@@ -1,0 +1,78 @@
+/Users/jason.tan/dev/workspace/test/tennis-7/venv/bin/python /Users/jason.tan/dev/workspace/test/tennis-7/main.py 
+2025-09-01 21:58:17,260 - __main__ - INFO - Start processing
+2025-09-01 21:58:17,295 - key_points_detector - INFO - Image dimensions: 1920x1080
+2025-09-01 21:58:17,421 - key_points_detector - INFO - Number of lines: 440
+2025-09-01 21:58:17,424 - line_utils - INFO - group_lines: [array([ 806,  297, 1306,  297], dtype=int32), array([ 806,  297, 1306,  297], dtype=int32), array([ 808,  300, 1309,  300], dtype=int32)]
+2025-09-01 21:58:17,424 - line_utils - INFO - group_lines: [array([ 818,  367, 1069,  367], dtype=int32), array([ 737,  370, 1070,  370], dtype=int32)]
+2025-09-01 21:58:17,424 - line_utils - INFO - group_lines: [array([ 965,  475, 1263,  475], dtype=int32), array([ 880,  478, 1287,  478], dtype=int32)]
+2025-09-01 21:58:17,424 - line_utils - INFO - group_lines: [array([ 753,  631, 1233,  631], dtype=int32), array([ 803,  634, 1179,  634], dtype=int32), array([533, 635, 811, 635], dtype=int32)]
+2025-09-01 21:58:17,424 - line_utils - INFO - group_lines: [array([ 714,  838, 1102,  838], dtype=int32)]
+2025-09-01 21:58:17,424 - line_utils - INFO - group_lines: [array([192, 906, 461, 906], dtype=int32)]
+2025-09-01 21:58:17,424 - line_utils - INFO - group_lines: [array([ 806,  297, 1306,  297], dtype=int32), array([ 806,  297, 1306,  297], dtype=int32), array([ 808,  300, 1309,  300], dtype=int32)]
+2025-09-01 21:58:17,424 - line_utils - INFO - group_lines: [array([ 880,  478, 1287,  478], dtype=int32)]
+2025-09-01 21:58:17,424 - line_utils - INFO - group_lines: [array([ 753,  631, 1233,  631], dtype=int32), array([ 803,  634, 1179,  634], dtype=int32)]
+2025-09-01 21:58:17,425 - line_utils - INFO - group_lines: [array([ 714,  838, 1102,  838], dtype=int32)]
+2025-09-01 21:58:17,425 - line_utils - INFO - group_lines: [array([ 806,  297, 1306,  297], dtype=int32), array([ 806,  297, 1306,  297], dtype=int32), array([ 808,  300, 1309,  300], dtype=int32)]
+2025-09-01 21:58:17,425 - line_utils - INFO - group_lines: [array([ 737,  370, 1070,  370], dtype=int32)]
+2025-09-01 21:58:17,425 - line_utils - INFO - group_lines: [array([ 880,  478, 1287,  478], dtype=int32)]
+2025-09-01 21:58:17,425 - line_utils - INFO - group_lines: [array([ 753,  631, 1233,  631], dtype=int32), array([ 803,  634, 1179,  634], dtype=int32)]
+2025-09-01 21:58:17,425 - line_utils - INFO - group_lines: [array([ 714,  838, 1102,  838], dtype=int32)]
+2025-09-01 21:58:17,425 - key_points_detector - INFO - Final length: 312
+2025-09-01 21:58:17,425 - line_utils - INFO - group_lines: [array([728, 296, 784, 296], dtype=int32), array([ 806,  297, 1306,  297], dtype=int32), array([671, 299, 807, 299], dtype=int32), array([ 808,  300, 1309,  300], dtype=int32)]
+2025-09-01 21:58:17,425 - line_utils - INFO - group_lines: [array([1070,  368, 1247,  368], dtype=int32), array([ 737,  370, 1070,  370], dtype=int32), array([1071,  371, 1255,  371], dtype=int32), array([247, 372, 305, 375], dtype=int32)]
+2025-09-01 21:58:17,425 - line_utils - INFO - group_lines: [array([400, 476, 488, 476], dtype=int32), array([670, 477, 879, 477], dtype=int32), array([1396,  477, 1492,  478], dtype=int32), array([ 880,  478, 1287,  478], dtype=int32)]
+2025-09-01 21:58:17,425 - line_utils - INFO - group_lines: [array([ 753,  631, 1233,  631], dtype=int32), array([1234,  632, 1354,  632], dtype=int32), array([527, 632, 761, 632], dtype=int32), array([ 803,  634, 1179,  634], dtype=int32)]
+2025-09-01 21:58:17,426 - line_utils - INFO - group_lines: [array([453, 837, 566, 836], dtype=int32), array([ 714,  838, 1102,  838], dtype=int32), array([1536,  839, 1619,  839], dtype=int32), array([1103,  839, 1251,  839], dtype=int32), array([1252,  840, 1349,  840], dtype=int32), array([501, 840, 592, 840], dtype=int32), array([238, 840, 451, 837], dtype=int32)]
+2025-09-01 21:58:17,426 - key_points_detector - INFO - 5 key_horizontal_lines: [(671, 298, 1309, 298), (247, 371, 1255, 371), (400, 477, 1492, 477), (527, 632, 1354, 632), (238, 838, 1619, 838)]
+2025-09-01 21:58:17,427 - key_points_detector - INFO - Final length: 159
+2025-09-01 21:58:17,427 - key_points_detector - INFO - key_vertical_lines: [(602, 296, 243, 844), (695, 296, 484, 733), (958, 371, 955, 591), (1217, 298, 1488, 838), (1307, 298, 1679, 845)]
+2025-09-01 21:58:17,427 - key_points_detector - INFO - key_points: [(601, 298), (1307, 298), (247, 838), (1674, 838), (694, 298), (433, 838), (1217, 298), (1488, 838), (659, 371), (1254, 371), (533, 632), (1385, 632), (958, 371), (954, 632)]
+
+
+/Users/jason.tan/dev/workspace/test/tennis-7/venv/bin/python /Users/jason.tan/dev/workspace/test/tennis-7/main.py 
+2025-09-01 21:59:50,720 - __main__ - INFO - Start processing
+2025-09-01 21:59:50,749 - key_points_detector - INFO - Image dimensions: 1920x1080
+2025-09-01 21:59:50,857 - key_points_detector - INFO - Number of lines: 440
+2025-09-01 21:59:50,859 - line_utils - INFO - group_lines: [array([ 806,  297, 1306,  297], dtype=int32)]
+2025-09-01 21:59:50,859 - line_utils - INFO - group_lines: [array([ 808,  300, 1309,  300], dtype=int32)]
+2025-09-01 21:59:50,859 - line_utils - INFO - group_lines: [array([ 818,  367, 1069,  367], dtype=int32)]
+2025-09-01 21:59:50,859 - line_utils - INFO - group_lines: [array([ 737,  370, 1070,  370], dtype=int32)]
+2025-09-01 21:59:50,859 - line_utils - INFO - group_lines: [array([ 965,  475, 1263,  475], dtype=int32)]
+2025-09-01 21:59:50,859 - line_utils - INFO - group_lines: [array([ 880,  478, 1287,  478], dtype=int32)]
+2025-09-01 21:59:50,859 - line_utils - INFO - group_lines: [array([ 753,  631, 1233,  631], dtype=int32)]
+2025-09-01 21:59:50,859 - line_utils - INFO - group_lines: [array([ 803,  634, 1179,  634], dtype=int32), array([533, 635, 811, 635], dtype=int32)]
+2025-09-01 21:59:50,859 - line_utils - INFO - group_lines: [array([ 714,  838, 1102,  838], dtype=int32)]
+2025-09-01 21:59:50,859 - line_utils - INFO - group_lines: [array([192, 906, 461, 906], dtype=int32)]
+2025-09-01 21:59:50,859 - line_utils - INFO - group_lines: [array([ 806,  297, 1306,  297], dtype=int32)]
+2025-09-01 21:59:50,859 - line_utils - INFO - group_lines: [array([ 808,  300, 1309,  300], dtype=int32)]
+2025-09-01 21:59:50,859 - line_utils - INFO - group_lines: [array([ 880,  478, 1287,  478], dtype=int32)]
+2025-09-01 21:59:50,859 - line_utils - INFO - group_lines: [array([ 753,  631, 1233,  631], dtype=int32)]
+2025-09-01 21:59:50,859 - line_utils - INFO - group_lines: [array([ 803,  634, 1179,  634], dtype=int32)]
+2025-09-01 21:59:50,859 - line_utils - INFO - group_lines: [array([ 714,  838, 1102,  838], dtype=int32)]
+2025-09-01 21:59:50,860 - line_utils - INFO - group_lines: [array([ 806,  297, 1306,  297], dtype=int32)]
+2025-09-01 21:59:50,860 - line_utils - INFO - group_lines: [array([ 808,  300, 1309,  300], dtype=int32)]
+2025-09-01 21:59:50,860 - line_utils - INFO - group_lines: [array([ 753,  631, 1233,  631], dtype=int32)]
+2025-09-01 21:59:50,860 - line_utils - INFO - group_lines: [array([ 806,  297, 1306,  297], dtype=int32)]
+2025-09-01 21:59:50,860 - line_utils - INFO - group_lines: [array([ 808,  300, 1309,  300], dtype=int32)]
+2025-09-01 21:59:50,860 - line_utils - INFO - group_lines: [array([ 880,  478, 1287,  478], dtype=int32)]
+2025-09-01 21:59:50,860 - line_utils - INFO - group_lines: [array([ 753,  631, 1233,  631], dtype=int32)]
+2025-09-01 21:59:50,860 - line_utils - INFO - group_lines: [array([ 806,  297, 1306,  297], dtype=int32)]
+2025-09-01 21:59:50,860 - line_utils - INFO - group_lines: [array([ 808,  300, 1309,  300], dtype=int32)]
+2025-09-01 21:59:50,860 - line_utils - INFO - group_lines: [array([ 880,  478, 1287,  478], dtype=int32)]
+2025-09-01 21:59:50,860 - line_utils - INFO - group_lines: [array([ 753,  631, 1233,  631], dtype=int32)]
+2025-09-01 21:59:50,861 - line_utils - INFO - group_lines: [array([ 806,  297, 1306,  297], dtype=int32)]
+2025-09-01 21:59:50,861 - line_utils - INFO - group_lines: [array([ 808,  300, 1309,  300], dtype=int32)]
+2025-09-01 21:59:50,861 - line_utils - INFO - group_lines: [array([ 880,  478, 1287,  478], dtype=int32)]
+2025-09-01 21:59:50,861 - line_utils - INFO - group_lines: [array([ 753,  631, 1233,  631], dtype=int32)]
+2025-09-01 21:59:50,861 - line_utils - INFO - group_lines: [array([ 714,  838, 1102,  838], dtype=int32)]
+2025-09-01 21:59:50,861 - key_points_detector - INFO - Final length: 382
+2025-09-01 21:59:50,861 - line_utils - INFO - group_lines: [array([606, 295, 670, 295], dtype=int32), array([728, 296, 784, 296], dtype=int32), array([ 806,  297, 1306,  297], dtype=int32), array([671, 299, 807, 299], dtype=int32)]
+2025-09-01 21:59:50,861 - line_utils - INFO - group_lines: [array([671, 299, 807, 299], dtype=int32), array([ 808,  300, 1309,  300], dtype=int32)]
+2025-09-01 21:59:50,861 - line_utils - INFO - group_lines: [array([400, 476, 488, 476], dtype=int32), array([670, 477, 879, 477], dtype=int32), array([1396,  477, 1492,  478], dtype=int32), array([ 880,  478, 1287,  478], dtype=int32)]
+2025-09-01 21:59:50,861 - line_utils - INFO - group_lines: [array([ 753,  631, 1233,  631], dtype=int32), array([1234,  632, 1354,  632], dtype=int32), array([527, 632, 761, 632], dtype=int32)]
+2025-09-01 21:59:50,861 - line_utils - INFO - group_lines: [array([453, 837, 566, 836], dtype=int32), array([ 714,  838, 1102,  838], dtype=int32), array([1536,  839, 1619,  839], dtype=int32), array([1103,  839, 1251,  839], dtype=int32), array([1252,  840, 1349,  840], dtype=int32), array([501, 840, 592, 840], dtype=int32), array([238, 840, 451, 837], dtype=int32)]
+2025-09-01 21:59:50,862 - key_points_detector - INFO - 5 key_horizontal_lines: [(606, 297, 1306, 297), (671, 299, 1309, 299), (400, 477, 1492, 477), (527, 631, 1354, 631), (238, 838, 1619, 838)]
+2025-09-01 21:59:50,862 - key_points_detector - ERROR - The size of the court boxes are not correct
+2025-09-01 21:59:50,863 - key_points_detector - INFO - Final length: 159
+2025-09-01 21:59:50,863 - key_points_detector - INFO - key_vertical_lines: [(602, 296, 243, 844), (695, 296, 484, 733), (958, 371, 955, 591), (1217, 298, 1488, 838), (1307, 298, 1679, 845)]
+2025-09-01 21:59:50,863 - key_points_detector - INFO - key_points: [(601, 297), (1306, 297), (247, 838), (1674, 838), (695, 297), (433, 838), (1216, 297), (1488, 838), (694, 299), (1218, 299), (533, 631), (1384, 631), (959, 299), (954, 631)]
